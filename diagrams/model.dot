@@ -1,0 +1,9 @@
+digraph model {
+rankdir=LR
+node [shape=record style=filled fillcolor="#E0F2F0" fontname="Helvetica"]
+customer [label="{customer|PK customerid|name|age|age_group|country}"]
+purchase [label="{purchase|PK FK customerid|FK date|cents|purchase_category}" fillcolor="#17334D" fontcolor=white]
+calendar [label="{calendar|PK date|month|quarter}"]
+customer -> purchase [label=" 1 to 1  "]
+calendar -> purchase [label=" 1 to many  "]
+}

@@ -1,0 +1,22 @@
+2026-12-20 21:44:43,265 INFO START
+2026-12-20 21:44:43,290 INFO PASS source schema
+2026-12-20 21:44:43,291 INFO PASS 10,000 source records
+2026-12-20 21:44:43,302 INFO PASS no blanks, nulls or duplicate rows removed
+2026-12-20 21:44:43,303 INFO PASS unique positive integer IDs
+2026-12-20 21:44:43,304 INFO PASS integer ages 1–100
+2026-12-20 21:44:43,304 INFO PASS amount range and precision
+2026-12-20 21:44:43,369 INFO PASS calendar join and enrichment coverage
+2026-12-20 21:44:43,445 INFO PASS foreign keys
+2026-12-20 21:44:43,520 INFO Matched every loaded field. Total 3248277.55
+2026-12-20 21:44:44,163 INFO SUCCESS after 0.90s
+2026-12-20 21:45:15,255 INFO START
+2026-12-20 21:45:15,264 INFO PASS source schema
+2026-12-20 21:45:15,264 INFO PASS 10,000 source records
+2026-12-20 21:45:15,273 INFO PASS no blanks, nulls or duplicate rows removed
+2026-12-20 21:45:15,274 INFO PASS unique positive integer IDs
+2026-12-20 21:45:15,274 INFO PASS integer ages 1–100
+2026-12-20 21:45:15,275 INFO PASS amount range and precision
+2026-12-20 21:45:15,325 INFO PASS calendar join and enrichment coverage
+2026-12-20 21:45:15,378 INFO PASS foreign keys
+2026-12-20 21:45:15,413 INFO Matched every loaded field. Total 3248277.55
+2026-12-20 21:45:15,962 INFO SUCCESS after 0.71s
